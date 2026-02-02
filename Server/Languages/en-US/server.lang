@@ -1,0 +1,13 @@
+items.Armor_Power_Chestplate.name=Power Armor Chestplate
+items.Armor_Power_Armor_Hands.name=Power Armor Hands
+items.Armor_Power_Armor_Helmet.name=Power Armor Helmet
+items.Armor_Power_Armor_Legs.name=Power Armor Legs
+items.Weapon_Gun_Ammo.name=Gun Ammo
+items.Bench_Gun.name=Gun Workbench
+items.Bench_Gun.description=Used to create sophisticated tech weapons.
+items.Ingredient_Electronic_Board.name=Electronic Board
+items.Weapon_Pipe_Gun.name=Pipe Gun
+items.Weapon_Service_Rifle.name=Service Rifle
+benchCategories.armors=Armors
+benchCategories.guns=Guns
+
